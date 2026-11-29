@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:22:38.403593+00:00",
+  "updated": "2026-11-29T18:49:59.494970+00:00",
   "source": "Yahoo Finance \u2014 WTI (CL=F) & Brent (BZ=F) front-month futures",
   "unit": "USD/bbl",
   "wti": [
@@ -723,7 +723,7 @@
     },
     {
       "date": "2026-11-27",
-      "price": 95.44
+      "price": 90.84
     }
   ]
 }
